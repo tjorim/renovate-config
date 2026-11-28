@@ -277,6 +277,27 @@
         "lucide-react"
       ],
       "groupName": "lucide"
+    },
+    {
+      "description": [
+        "Schedule-X calendar component, plugins and theme release together"
+      ],
+      "matchDatasources": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "@schedule-x/*"
+      ],
+      "groupName": "schedule-x"
+    },
+    {
+      "matchDatasources": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "dayjs"
+      ],
+      "groupName": "dayjs"
     }
   ]
 }
