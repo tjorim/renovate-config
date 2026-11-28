@@ -22,15 +22,6 @@
         "npm"
       ],
       "matchPackageNames": [
-        "dayjs"
-      ],
-      "groupName": "dayjs"
-    },
-    {
-      "matchDatasources": [
-        "npm"
-      ],
-      "matchPackageNames": [
         "leaflet",
         "react-leaflet",
         "@types/leaflet"
