@@ -12,7 +12,7 @@ daynest, travel, worktime). It replaces five hand-synced `dependabot.yml` files 
 | `default.json` | Base: Friday 18:00 UTC to Saturday 12:00 UTC window, labels, `deps:` commit style, 3-day `minimumReleaseAge`, weekly lockfile maintenance, GitHub Actions, Docker, compose, `codeql` group |
 | `js.json` | npm/pnpm groups shared by the frontends, `rangeStrategy: bump` |
 | `python.json` | uv groups shared by the backends |
-| `android.json` | `android-build` group (AGP + Kotlin + KSP) |
+| `android.json` | `android-build` group (AGP + Kotlin + KSP); Maven lookups through Google's mirror of Maven Central, which rate-limits the hosted app |
 | `home-assistant.json` | Base + Python library groups; enables Python, GitHub Actions and HA manifest requirements for custom integrations |
 | `python-library.json` | Standalone Python libraries: base + Python groups and lower-bound version bumps |
 | `python-lib.json` | `testing` and `linting` groups for the small Python libs and HA integrations |

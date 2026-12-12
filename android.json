@@ -19,6 +19,35 @@
         "com.google.devtools.ksp*"
       ],
       "groupName": "android-build"
+    },
+    {
+      "description": [
+        "Maven Central rate-limits the hosted Renovate app (HTTP 429). One failed lookup leaves every group branch in the repo unchanged, so look up through Google's mirror instead.",
+        "This replaces the registries read from the Gradle build: a repo that adds another one (JitPack, for example) has to add it here."
+      ],
+      "matchDatasources": [
+        "maven"
+      ],
+      "registryUrls": [
+        "https://dl.google.com/android/maven2/",
+        "https://maven-central.storage-download.googleapis.com/maven2/"
+      ]
+    },
+    {
+      "description": [
+        "Gradle plugin markers also need the Plugin Portal. It is not listed for libraries because it redirects what it does not host to Maven Central."
+      ],
+      "matchDatasources": [
+        "maven"
+      ],
+      "matchPackageNames": [
+        "/\\.gradle\\.plugin$/"
+      ],
+      "registryUrls": [
+        "https://dl.google.com/android/maven2/",
+        "https://maven-central.storage-download.googleapis.com/maven2/",
+        "https://plugins.gradle.org/m2/"
+      ]
     }
   ]
 }
